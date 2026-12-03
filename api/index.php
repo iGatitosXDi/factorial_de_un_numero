@@ -74,7 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <header class="bg-dark text-white py-4 mb-4">
       <div class="container text-center">
         <h1 class="h3 mb-1">Calculadora de Factorial</h1>
-        <p class="mb-0 text-light">Calcula el factorial ($n!$) de cualquier número entero positivo</p>
+        <p class="mb-0 text-light">Calcula el factorialde cualquier número entero positivo</p>
       </div>
     </header>
 
@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <div class="card-body p-4">
           <form method="POST" action="">
             <div class="form-group">
-              <label for="numero" class="font-weight-bold">Ingresa un número (0 - 1000):</label>
+              <label for="numero" class="font-weight-bold">Ingresa un número:</label>
               <input
                 type="number"
                 class="form-control form-control-lg"
